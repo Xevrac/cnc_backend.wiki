@@ -64,3 +64,40 @@ URIs to note:
 
 Some content can be retrievable using Web Archive. However a lot of the core components that would have saved us a lot of time weren't captured due to a robots.txt unfortunately. We need to create the ShellUI again from scratch. This is a slow process and will take time.
 
+## JS Requests
+
+As mentioned above the JS layer can interact with the client layer via ..execute call which fires the method encased in the function to the client for execution.
+
+When recreating the ShellUI we can interact with the game using javascript but the catch is we need to dissect each request the game is expecting. Here are some examples which I now understand.
+
+**Quit Game**
+
+`function quitClient() {
+    gameclient.execute('RTSClient.Quit');
+}`
+
+**Create Game (Blaze)**
+
+`function createBlazeGame() {
+    shellaccesslayer.execute({
+        _response: ShellResult,
+        url: "/blaze/createGame?gameName=XEVRAC&players=4"
+    });
+}`
+
+**Create Game (Local)**
+
+`function createGame() {
+    var configFile = 'C:\\CNCO\\level.cfg';
+    var levelName = 'Levels/SP/Alpha_Tutorial/Alpha_Tutorial';
+    var playerId = 1;
+
+    var command = 'RtsClient.createGame ' + configFile + ' ' + levelName + ' ' + playerId;
+    console.log('Executing command:', command);
+
+    try {
+        gameclient.execute(command);
+    } catch (error) {
+        console.error('Error executing command:', error);
+    }
+}`
