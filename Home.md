@@ -11,3 +11,19 @@ Here will reside as much documentation as possible, you are all welcome to contr
 The intent behind this is so others can pickup on components, code and works where I leave off or don't have time or experience to implement. 
 
 There's **no support** on getting the client running, nor any issues you run into. This is for advanced users only, the game is not in a playable state yet. If you're not a developer, check back later for a release!
+
+## Client Information
+
+* Published by Electronic Arts
+* Developed by Victory Games
+* Uses BlazeSDK `3.19.4.0`
+* Uses EAWebKit `13.2.1.0`
+   * Source Code for EAWebKit is readily available from EA via GPL and closest available version is [13.2.0.0](https://gpl.ea.com/packages/EAWebKit_13.3.2.0.0.zip)
+* Uses Frostbite `1015362`
+   * BF3 (FB2) is roughly `665523`
+   * BF4 (FB3) is roughly `1235684`
+   * That makes CNC FB2.5
+* Some of the assembly structure can be identified by BF3 `.PDB`
+
+
+
