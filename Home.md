@@ -50,4 +50,14 @@ There's **no support** on getting the client running, nor any issues you run int
 > ℹ️ The JS layer can interact with the client layer via ..execute call which fires the method encased in the function to the client for execution.
 > E.g. gameclient.execute('Render.DrawFps true')
 
+## Web Requests
+
+The game when launched makes a request to an Amazon S3 bucket that no longer exists. That is why the screen is black if you just launch it with no shell to point it to. 
+
+URIs to note:
+* s3.amazonaws.com/config.cncg2
+* https://stgwww.cnc.ea.com
+* https://prdwww.cnc.ea.com
+
+Some content can be retrievable using Web Archive. However a lot of the core components that would have saved us a lot of time weren't captured due to a robots.txt unfortunately. We need to create the ShellUI again from scratch. This is a slow process and will take time.
 
