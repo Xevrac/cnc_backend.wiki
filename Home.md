@@ -1,5 +1,7 @@
 <img src="https://i.ibb.co/PF3B9qn/logo.png">
 
+<hr>
+
 Welcome back commander,
 
 This is the cnc_backend docs.
