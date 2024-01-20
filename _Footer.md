@@ -1,0 +1,1 @@
+Command and Conquer™ belongs to respective owner(s); Electronic Arts Inc. ("EA"). `cnc_backend` is not endorsed, sponsored, or affiliated with Electronic Arts Inc.
