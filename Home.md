@@ -32,7 +32,7 @@ There's **no support** on getting the client running, nor any issues you run int
    * [Here](https://xevnet.au/f/cnc_js_commands_eawebkit.txt) is a list of all the **JS** commands, this layer is powered by EAWebKit
    * [Here](https://xevnet.au/f/cnc_client_commands_fb.txt) is a list of all the **client** commands, these are compiled into the Frostbite game directly
 
-> ℹ️ The JS layer can interact with the client layer via ..execute call which fires the method encased in the function.
+> ℹ️ The JS layer can interact with the client layer via ..execute call which fires the method encased in the function to the client for execution.
 > E.g. gameclient.execute('Render.DrawFps true')
 
 
