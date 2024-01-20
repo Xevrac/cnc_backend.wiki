@@ -29,8 +29,8 @@ There's **no support** on getting the client running, nor any issues you run int
 
 * Game is heavily server-sided in its architecture
    * Uses a new **javascript** layer that can be called upon using specified commands
-   * [Here](#ComingSoon) is a list of all the **JS** commands, this layer is powered by EAWebKit
-   * [Here](#ComingSoon) is a list of all the **client** commands, these are compiled into the Frostbite game directly
+   * [Here](https://xevnet.au/f/cnc_js_commands_eawebkit.txt) is a list of all the **JS** commands, this layer is powered by EAWebKit
+   * [Here](https://xevnet.au/f/cnc_client_commands_fb.txt) is a list of all the **client** commands, these are compiled into the Frostbite game directly
 
 > ℹ️ The JS layer can interact with the client layer via ..execute call which fires the method encased in the function.
 > E.g. gameclient.execute('Render.DrawFps true')
