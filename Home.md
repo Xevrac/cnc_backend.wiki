@@ -68,7 +68,7 @@ Some content can be retrievable using Web Archive. However a lot of the core com
 
 As mentioned above the JS layer can interact with the client layer via ..execute call which fires the method encased in the function to the client for execution.
 
-When recreating the ShellUI we can interact with the game using javascript but the catch is we need to dissect each request the game is expecting. Here are some examples which I now understand.
+When recreating the ShellUI we can interact with the game using javascript but the catch is we need to dissect each request the game is expecting. Here are some simple examples for you to understand.
 
 **Quit Game**
 
@@ -85,19 +85,4 @@ When recreating the ShellUI we can interact with the game using javascript but t
     });
 }`
 
-**Create Game (Local)**
-
-`function createGame() {
-    var configFile = 'C:\\CNCO\\level.cfg';
-    var levelName = 'Levels/SP/Alpha_Tutorial/Alpha_Tutorial';
-    var playerId = 1;
-
-    var command = 'RtsClient.createGame ' + configFile + ' ' + levelName + ' ' + playerId;
-    console.log('Executing command:', command);
-
-    try {
-        gameclient.execute(command);
-    } catch (error) {
-        console.error('Error executing command:', error);
-    }
-}`
+You can see more complex examples in the .js implementation itself under /shell/js of the wwwroot directly attached to this repo.
