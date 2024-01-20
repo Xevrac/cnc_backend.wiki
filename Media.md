@@ -10,6 +10,9 @@
 **Initial ShellUI initialization**
 <img src="https://xev.au/v5PGk">
 
+**ShellUI as of 21012024 (v1.2.2)**
+<img src="https://xev.au/eWBHw">
+
 
 **Loading screen when \Levels\FrontEndTest\FrontEndTest\ is loading**
 > In-game menu
