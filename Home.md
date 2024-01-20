@@ -33,7 +33,7 @@ There's **no support** on getting the client running, nor any issues you run int
       * [Here](https://xevnet.au/f/cnc_patched_hosts.txt) is the reference file to patch the hosts
    * Create a local loopback adapter and statically assign it with IPv4 address `10.20.102.99`
    * **Todo**: [Built-in webserver](https://github.com/Xevrac/cnc_backend/issues/5)
-   * **Temporary**: Use a external webserver tool like RebexTinyWebServer for hosting the www content locally on machine
+   * **Temporary**: Use a external webserver tool like RebexTinyWebServer for hosting the [www content](#ComingSoon) locally on machine
        * ⚠️ If you don't do this, game will have black screen as the ShellUI web elements cannot be found
    * CNC build `150805`
    * Patched executable
