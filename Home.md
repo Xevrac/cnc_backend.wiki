@@ -25,6 +25,21 @@ There's **no support** on getting the client running, nor any issues you run int
    * That makes CNC FB2.5
 * Some of the assembly structure can be identified by BF3 `.PDB`
 
+## Running the game
+> ℹ️ Right now this process is difficult and requires a lot of small configuration steps, in future this will be much more simplified. If you're not a developer please do not proceed as some of these changes can cause unintended consequences to your Windows operating environment if done so incorrectly.
+
+* To run the game you need to have
+   * Patch hosts in Windows 
+      * [Here](https://xevnet.au/f/cnc_patched_hosts.txt) is the reference file to patch the hosts
+   * Create a local loopback adapter and statically assign it with IPv4 address `10.20.102.99`
+   * **Todo**: [Built-in webserver](https://github.com/Xevrac/cnc_backend/issues/5)
+   * **Temporary**: Use a external webserver tool like RebexTinyWebServer for hosting the www content locally on machine
+       * ⚠️ If you don't do this, game will have black screen as the ShellUI web elements cannot be found
+   * CNC build `150805`
+   * Patched executable
+   * Create `.bat` file and add **only** these args:
+      * `CnC.exe -thinclient 0 -Core.LogLevel Debug -Core.DiablogLevel Debug`
+
 ## Client Implementations
 
 * Game is heavily server-sided in its architecture
