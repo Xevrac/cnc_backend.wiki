@@ -36,7 +36,7 @@ There's **no support** on getting the client running, nor any issues you run int
    * **Temporary**: Use a external webserver tool like RebexTinyWebServer for hosting the [www content](https://github.com/Xevrac/cnc_backend/blob/main/cnc_shellui_wwwroot-1.2.2.zip) locally on machine
        * ⚠️ If you don't do this, game will have black screen as the ShellUI web elements cannot be found
    * CNC build `150805`
-   * Patched executable
+   * Patched `cnc.exe`
    * Patched `dinput8.dll` 
    * Create `.bat` file and add **only** these args:
       * `CnC.exe -thinclient 0 -Core.LogLevel Debug -Core.DiablogLevel Debug`
