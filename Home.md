@@ -37,6 +37,7 @@ There's **no support** on getting the client running, nor any issues you run int
        * ⚠️ If you don't do this, game will have black screen as the ShellUI web elements cannot be found
    * CNC build `150805`
    * Patched `cnc.exe` to bypass activation
+      * MD5 `23769e6d2db774e230b786e37adda6be`
    * Patched `dinput8.dll` to redirect addresses
    * Create `.bat` file and add **only** these args:
       * `CnC.exe -thinclient 0 -Core.LogLevel Debug -Core.DiablogLevel Debug`
