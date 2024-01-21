@@ -24,6 +24,8 @@ There's **no support** on getting the client running, nor any issues you run int
    * BF4 (FB3) is roughly `1235684`
    * That makes CNC FB2.5
 * Some of the assembly structure can be identified by BF3 `.PDB`
+* Client outputs basic data to `C:\Users\%userprofile%\Documents\CNCO_DL`
+   * Folders: Screenshots, Temp Logs (Client), Server Logs
 
 ## Running the game
 > ℹ️ Right now this process is difficult and requires a lot of small configuration steps, in future this will be much more simplified. If you're not a developer please do not proceed as some of these changes can cause unintended consequences to your Windows operating environment if done so incorrectly.
