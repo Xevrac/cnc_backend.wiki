@@ -29,7 +29,7 @@ There's **no support** on getting the client running, nor any issues you run int
 * Client configuration file is `./Scripts/Win32Game.cfg`
 
 ## Running the game
-> ℹ️ Right now this process is difficult and requires a lot of small configuration steps, in future this will be much more simplified. If you're not a developer please do not proceed as some of these changes can cause unintended consequences to your Windows operating environment if done so incorrectly.
+> ℹ️ This process requires a lot of configuration steps; in future this will be much more simplified. If you're not a developer, **do not proceed** as some of these changes can cause unintended consequences to your Windows operating environment if done so incorrectly.
 
 * To run the game you need to have
    * Patch hosts in Windows 
