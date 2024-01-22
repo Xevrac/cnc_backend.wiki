@@ -26,6 +26,7 @@ There's **no support** on getting the client running, nor any issues you run int
 * Some of the assembly structure can be identified by BF3 `.PDB`
 * Client outputs basic data to `C:\Users\%userprofile%\Documents\CNCO_DL`
    * Folders: Screenshots, Temp Logs (Client), Server Logs
+* Client configuration file is `./Scripts/Win32Game.cfg`
 
 ## Running the game
 > ℹ️ Right now this process is difficult and requires a lot of small configuration steps, in future this will be much more simplified. If you're not a developer please do not proceed as some of these changes can cause unintended consequences to your Windows operating environment if done so incorrectly.
