@@ -98,6 +98,21 @@ When recreating the ShellUI we can interact with the game using javascript but t
                 }, 9876);
             }`
 
+**Try to connect to game locally (non Blaze)**
+
+`function executeSalamanderGameReady() {    
+                const request = {
+                    _response: ShellResult,
+                    _resource: "/salamander/attribute",
+                    playerID: "999",
+                    key: "GameReady",
+                    value: "localhost"
+                };
+                shellaccesslayer.execute(request);
+            }`
+
+Tries to connect to game on port 54321.
+
 You can see more complex examples in the .js implementation itself under /shell/js of the wwwroot directly attached to this repo.
 
 ## Network
