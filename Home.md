@@ -90,6 +90,14 @@ When recreating the ShellUI we can interact with the game using javascript but t
     });
 }`
 
+**Start a WebsocketListener on port 9876 for example**
+
+`function startWebsocketListener() {
+                shellaccesslayer.startWebsocketListener(function(event) {
+                    ShellResult(event.data);
+                }, 9876);
+            }`
+
 You can see more complex examples in the .js implementation itself under /shell/js of the wwwroot directly attached to this repo.
 
 ## Network
@@ -99,3 +107,5 @@ Port for redirector is `42127`
 Port for backend is `10071`
 
 Internal serverIP is `10.20.102.99`
+
+Default WebsocketListener() port is `9000`
