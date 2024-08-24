@@ -22,7 +22,7 @@ There's **no support** on getting the client running, nor any issues you run int
 * Uses Frostbite `1015362`
    * BF3 (FB2) is roughly `665523`
    * BF4 (FB3) is roughly `1235684`
-   * That makes CNC FB2.5
+   * CNC uses a very late FB2 or a very early FB3
 * Some of the assembly structure can be identified by BF3 `.PDB`
 * Client outputs basic data to `C:\Users\%userprofile%\Documents\CNCO_DL`
    * Folders: Screenshots, Temp Logs (Client), Server Logs
