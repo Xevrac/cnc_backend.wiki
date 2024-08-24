@@ -52,7 +52,7 @@ There's **no support** on getting the client running, nor any issues you run int
    * [Here](https://xevnet.au/f/cnc_js_commands_eawebkit.txt) is a list of all the **JS** commands, this layer is powered by EAWebKit
    * [Here](https://xevnet.au/f/cnc_client_commands_fb.txt) is a list of all the **client** commands, these are compiled into the Frostbite game directly
 
-> ℹ️ The JS layer can interact with the client layer via ..execute call which fires the method encased in the function to the client for execution.
+> ℹ️ The JS layer can interact with the client layer via ..execute call which fires the client function inside the Webkit function for execution.
 > E.g. gameclient.execute('Render.DrawFps true')
 
 ## Web Requests
@@ -71,7 +71,7 @@ Some content can be retrievable using Web Archive. However a lot of the core com
 
 ## JS Requests
 
-As mentioned above the JS layer can interact with the client layer via ..execute call which fires the method encased in the function to the client for execution.
+As mentioned above the JS layer can interact with the client layer via ..execute call which fires the function to the client for execution.
 
 When recreating the ShellUI we can interact with the game using javascript but the catch is we need to dissect each request the game is expecting. Here are some simple examples for you to understand.
 
