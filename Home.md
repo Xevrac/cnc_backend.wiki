@@ -59,7 +59,7 @@ There's **no support** on getting the client running, nor any issues you run int
 
 The game when launched makes a request to an Amazon S3 bucket that no longer exists. That is why the screen is black if you just launch it with no shell to point it to. 
 
-When the game launches it makes a GET request to /config.cncg2/cncprod150805.cfg and this is what establishes the games initial configuration or what we like to call _environment_.
+When the game launches it makes a GET request to `./config.cncg2/cncprod150805.cfg` and this is what establishes the games initial configuration or what we like to call _environment_.
 * You can take a look at it [here](https://xevnet.au/f/cnc_prod150805_example.cfg)
 
 URIs to note:
