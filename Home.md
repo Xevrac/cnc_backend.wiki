@@ -67,7 +67,9 @@ URIs to note:
 * https://stgwww.cnc.ea.com
 * https://prdwww.cnc.ea.com
 
-Some content can be retrievable using Web Archive. However a lot of the core components that would have saved us a lot of time weren't captured due to a robots.txt unfortunately. We need to create the ShellUI again from scratch. This is a slow process and will take time.
+Some media content can be retrievable using Web Archive. However a lot of the core components that would have saved us a lot of time weren't captured due to a robots.txt unfortunately. 
+
+We need to create the ShellUI again from scratch. This is a slow process and will take time. We do not have any reference `html`, `js` or `css`. 
 
 ## JS Requests
 
