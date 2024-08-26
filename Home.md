@@ -124,3 +124,5 @@ Port for backend is `10071`
 Internal serverIP is `10.20.102.99`
 
 Default WebsocketListener() port is `9000`
+
+"/blaze/joinGame?gameID=1" looks for `PORT = 3659 (0x0E4B)`
